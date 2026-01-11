@@ -1,11 +1,11 @@
-# Aplikasi Manajemen Data Barang  
+# Aplikasi Manajemen Data Barang Elektronik 
 **Project UAS Pemrograman Web (OOP & Modular)**
 
-## Identitas
-Nama   : She She Metahanover 
-NIM    : 312410432
-Kelas  : TI.24.A.3
-Mata Kuliah : Pemrograman Web 1
+# Identitas
+## Nama   : She She Metahanover 
+## NIM    : 312410432
+## Kelas  : TI.24.A.3
+## Mata Kuliah : Pemrograman Web 1
 
 ---
 
@@ -68,7 +68,8 @@ CREATE TABLE products (
 ## Screenshot Aplikasi 
 1. Login Page 
 Halaman login dengan akun demo 
-<Img src="login.png">
+<img width="750" height="469" alt="image" src="https://github.com/user-attachments/assets/7c04397f-09d6-4057-beec-2001f94604ce" />
+
 Alur Login:
 - Pengguna membuka halaman login
 - Mengisi username dan password
@@ -76,21 +77,24 @@ Alur Login:
 - Jika berhasil, pengguna diarahkan ke dashboard
 - Jika gagal, sistem menampilkan pesan error
 
+---
 
 2. Dashboard 
 Halaman Dashboard merupakan halaman utama yang ditampilkan setelah pengguna berhasil login ke dalam sistem.
-<Img src="dashboard.png">
+<img width="1568" height="768" alt="image" src="https://github.com/user-attachments/assets/d17ed5d5-d2ec-456e-a959-24cda978253c" />
+
 Fungsi dashboard:
 - Menampilkan tampilan awal aplikasi
 - Akses menu daftar produk
 - Navigasi ke manajemen produk sesuai hak akses
 
+---
 
 3. Daftar Produk
 Fitur Daftar Produk merupakan halaman utama dalam aplikasi Manajemen Data Barang yang berfungsi untuk menampilkan seluruh data produk yang tersimpan di dalam database.
-<Img src="daftarproduk1.png">
+<img width="1494" height="832" alt="image" src="https://github.com/user-attachments/assets/07e862df-62d2-4751-b8ed-d7c555c33610" />
 
-<Img src="daftarproduk2.png">
+<img width="1494" height="823" alt="image" src="https://github.com/user-attachments/assets/27e05dc0-0e16-48b0-881e-123e1f174352" />
 Informasi yang ditampilkan:
 - Nama Produk
 - Harga Produk
@@ -98,25 +102,35 @@ Informasi yang ditampilkan:
 
 Fitur tambahan:
 - Pencarian produk berdasarkan nama
+<img width="610" height="143" alt="image" src="https://github.com/user-attachments/assets/2e2fd94a-4df3-4249-86f4-84cfb8a33996" />
+
 - Pagination untuk membatasi jumlah data per halaman
-<Img src="cariproduk.png">
+<img width="305" height="109" alt="image" src="https://github.com/user-attachments/assets/9454fd25-33aa-4a35-9ba6-b98d820098dc" />
 
-<Img src="pagination.png">
-
+---
 
 4. Edit Produk 
 Fitur Edit Produk digunakan untuk memperbarui data produk yang sudah tersimpan di dalam database.
-<Img src="editproduk.png">
+<img width="991" height="578" alt="image" src="https://github.com/user-attachments/assets/b19086d8-b16e-4964-94d1-2894cbc6b0ba" />
 
+---
 
 5. Hapus Produk 
 Fitur Hapus Produk digunakan untuk menghapus data produk yang sudah tidak diperlukan.
-<Img src="hapusproduk.png">
+<img width="714" height="244" alt="image" src="https://github.com/user-attachments/assets/bf0357c2-f132-4e66-9253-440d157be112" />
 
+---
 
-6. Tambah Produk 
+6. Detail Produk 
+Fitur Detail Produk digunakan untuk menampilkan informasi lengkap dari satu produk yang dipilih oleh pengguna.
+<img width="1001" height="372" alt="image" src="https://github.com/user-attachments/assets/eb412a56-9473-4c0b-9add-8805059e5c78" />
+
+---
+
+7. Tambah Produk 
 Fitur Tambah Produk digunakan untuk menambahkan data produk baru ke dalam sistem.
-<Img src="tambahproduk.png">
+<img width="1019" height="618" alt="image" src="https://github.com/user-attachments/assets/ad60bc5a-4288-42d1-a771-d98520d792b4" />
+
 
 
 ## Akses Aplikasi 
